@@ -1,0 +1,43 @@
+*** SYNTHETIC DOCUMENT — FOR TESTING ONLY — NOT A REAL PATIENT ***
+
+SUNDARA BAY MEDICAL CENTRE
+112 Anna Nagar Main Road, Anna Nagar, Chennai · 044-41000000
+
+DISCHARGE SUMMARY
+
+Patient Name   : Revathi Subramanian
+Patient ID     : P1007
+Age / Sex      : 54 / Female
+Date of Admission : 01-12-2026
+Date of Discharge : 06-12-2026
+Consultant     : Dr. Arun Prakash (General Medicine)
+
+Diagnosis:
+Community acquired pneumonia, left lower lobe. Type 2 Diabetes Mellitus.
+
+Hospital Course:
+Patient admitted with fever and cough for 4 days. Chest X-ray showed left lower lobe
+consolidation. Treated with IV antibiotics, switched to oral on day 4. Fever settled.
+Blood sugars controlled on oral medicines. Stable at discharge.
+
+Discharge Medications:
+1. Tab. Amoxicillin-Clavulanate 625 mg — twice daily after breakfast at 8:00 AM and after dinner at 8:00 PM for 5 days
+2. Tab. Metformin 500 mg — twice daily after breakfast at 8:00 AM and after dinner at 8:00 PM
+3. Tab. Paracetamol 500 mg — at night at 9:00 PM for 3 days
+4. Tab. Vitamin C 500 mg — once daily after lunch at 1:00 PM for 10 days
+
+Follow-up:
+- Review with Dr. Arun Prakash, General Medicine OPD, after 1 week.
+- Chest X-ray before the review visit.
+- Fasting blood sugar after 2 weeks.
+
+Advice:
+- Drink plenty of water. Eat light, home-cooked food.
+- Take rest for one week. Avoid cold drinks.
+- Check blood sugar at home every morning.
+
+Warning Signs — return to hospital immediately if:
+- Breathlessness or chest pain
+- Fever above 101°F that does not settle
+- Confusion or excessive sleepiness
+- Blood in sputum

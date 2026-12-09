@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 256 256"><title>CareBridge granny</title>
+  <!-- B: Granny's glasses. Hair bun + round glasses whose nose bridge is the "bridge" in CareBridge. -->
+  <path fill-rule="evenodd" d="M128 62 A76 76 0 1 1 127.9 62 Z M128 100 A52 52 0 1 0 128.1 100 Z"/>
+  <circle cx="128" cy="52" r="26"/>
+  <g fill="none" stroke="#000" stroke-width="8" stroke-linecap="round">
+    <circle cx="103" cy="152" r="19"/>
+    <circle cx="153" cy="152" r="19"/>
+    <path d="M122 148 Q128 140 134 148"/>
+    <path d="M112 186 Q128 198 144 186"/>
+  </g>
+</svg>

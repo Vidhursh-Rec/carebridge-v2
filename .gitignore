@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.log
+
+# Expo
+.expo/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local only
+_superseded/
+*.tsbuildinfo
+.hyperframes/
+brag-output/work/
+
+# Owner's Handbook (private build output + private word list)
+docs/handbook/forbidden.local.txt
+docs/handbook/out/

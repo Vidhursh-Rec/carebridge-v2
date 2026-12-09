@@ -1,0 +1,37 @@
+{
+  "brand": "CareBridge",
+  "tagline": "From hospital to home, together",
+  "brief": "A post-discharge care app for Indian families: the doctor approves the plan, and the patient and family get reminders in Tamil, Hindi or English. Most patients are elderly, so the mark must feel warm, friendly and easy to recognise.",
+  "adjectives": ["Indian", "elder-friendly", "caring", "warm"],
+  "criteria": "Success: a friendly character elders recognise, readable on a phone home screen, works in one colour, matches the Night Desk palette.",
+  "industry": "health",
+  "mockups": ["app-icon", "website", "social", "business-card", "signage", "sticker"],
+  "nav": ["How it works", "For hospitals", "Languages"],
+  "brand_color": "#0f2a24",
+  "tile_color": "#f2b63c",
+  "greyscale": false,
+  "final": true,
+  "designer": "CareBridge",
+  "concepts": [
+    {
+      "name": "Sprout",
+      "symbol": "kit/carebridge-symbol.svg",
+      "lockup": "kit/carebridge-horizontal.svg",
+      "stacked": "kit/carebridge-stacked.svg",
+      "avatar": "kit/carebridge-symbol-small.svg",
+      "symbol_on_tile": "kit/carebridge-symbol.svg",
+      "symbol_on_dark": "kit/carebridge-symbol-on-dark.svg",
+      "lockup_on_dark": "kit/carebridge-horizontal-on-dark.svg",
+      "stacked_on_dark": "kit/carebridge-stacked-on-dark.svg",
+      "idea": "Our seedling mascot holds the phone with the tick: today's dose is done.",
+      "rationale": [
+        "The same character patients already meet inside the app",
+        "Friendly for elders, but includes the whole family",
+        "Night Desk colours: deep green with a marigold app tile",
+        "A simplified head-only cut keeps it clear at 16 px"
+      ]
+    }
+  ],
+  "recommendation": "Sprout: the app's own character, warm for elders, clear from a home-screen icon to a hospital sign.",
+  "next_steps": ["Swap the app icon and splash in the mobile app", "Add the favicon set to the Carepedia site and admin console", "Run a trademark and reverse-image search before public launch"]
+}

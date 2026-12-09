@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 256 256"><title>CareBridge nurse</title>
+  <!-- A: The Nurse. Bob hair with a fringe line, nurse cap with a cross cut out, closed smiling eyes. -->
+  <path fill-rule="evenodd" d="M54 204 V140 A74 74 0 0 1 202 140 V204 Q202 214 192 214 H64 Q54 214 54 204 Z
+           M82 128 H174 V166 A46 46 0 0 1 82 166 Z"/>
+  <path fill-rule="evenodd" d="M82 60 H174 L163 30 Q161 24 155 24 H101 Q95 24 93 30 Z
+           M122 31 H134 V38 H141 V50 H134 V57 H122 V50 H115 V38 H122 Z"/>
+  <g fill="none" stroke="#000" stroke-width="8" stroke-linecap="round">
+    <path d="M100 160 Q110 150 120 160"/>
+    <path d="M136 160 Q146 150 156 160"/>
+    <path d="M116 184 Q128 194 140 184"/>
+  </g>
+</svg>

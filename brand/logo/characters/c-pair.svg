@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><title>CareBridge care pair</title>
+  <!-- C: The care pair. Two heads form one heart: granny (bun) on the left, nurse (cap) on the right. -->
+  <path d="M128 224 L54 150 A46 46 0 0 1 128 92 A46 46 0 0 1 202 150 Z"/>
+  <circle cx="74" cy="72" r="18"/>
+  <path fill-rule="evenodd" d="M150 76 H206 L198 54 Q196 48 190 48 H166 Q160 48 158 54 Z
+           M173 54 H183 V59 H188 V69 H183 V74 H173 V69 H168 V59 H173 Z"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round">
+    <path d="M128 100 V176" stroke-width="6"/>
+    <g stroke-width="7">
+      <path d="M72 132 Q79 125 86 132"/><path d="M96 132 Q103 125 110 132"/>
+      <path d="M146 132 Q153 125 160 132"/><path d="M170 132 Q177 125 184 132"/>
+      <path d="M82 158 Q91 165 100 158"/><path d="M156 158 Q165 165 174 158"/>
+    </g>
+  </g>
+</svg>
